@@ -100,7 +100,7 @@
 ### [BALL x PIT](https://store.steampowered.com/app/2062430/) — 2062430
 
 أسماء وأوصاف تظهر في مساحات ضيقة أثناء اللعب؛ كل حرف محسوب.
-`أسماء` · `أوصاف`
+`أسماء` · `أوصاف` · [التحميل](https://github.com/yumorgan34-netizen/BALL-x-PIT-Arabic/releases/latest)
 
 ### [Curse of Resthaven](https://store.steampowered.com/app/3796150/) — 3796150
 
