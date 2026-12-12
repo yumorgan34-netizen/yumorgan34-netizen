@@ -2,152 +2,147 @@
 
 # مرحبًا، أنا رياض 👋
 
-أنا **رياض**، مترجم ألعاب ومهندس أدوات تعريب. أُعرّب ألعاب Steam إلى العربية: الواجهة، الحوار،
-الأسماء، والخطوط، ثم أُعيد بناء ما يعرضه المحرك فعلًا لا ما يعرضه ملف الترجمة فقط.
+أنا **رياض**، مترجم ألعاب. أُعرّب ألعاب Steam إلى العربية: القصة، والحوار، والواجهة، والأسماء.
+أعمل حتى يقرأ اللاعب العربي اللعبة بلغته، ويشعر بها كما كتبها صانعوها.
 
 **العلامة:** The Missing Level — *ألعبني بالعربي* · **يوتيوب:** https://www.youtube.com/@TheMissingLevel
-أعمل على Windows وSteam، وأبدأ دائمًا من نسخة من اللعبة لا من مجلد اللعبة نفسه.
 
-درست علوم الحاسب وتخرّجت جامعيًا، وأشتغل على الحدّ الذي يلتقي فيه **الترجمة** بـ**الهندسة العكسية**
-و**الخطوط العربية** و**أدوات البناء**. اللعبة التي لا يقبلها محرّكها بالعربية ليست لعبة معرَّبة،
-ولو كان ملف الترجمة مكتملًا.
+درست علوم الحاسب وتخرّجت جامعيًا. الترجمة عندي كتابةٌ بالمعنى لا كلمة بكلمة: فصحى واضحة،
+ونبرة تحفظ شخصية كل متحدث، ومصطلح واحد ثابت من أول اللعبة إلى آخرها.
 
 <!-- اختياري: أضف اسم الجامعة وسنة التخرج هنا ليظهرا في السطر أعلاه -->
 
 ---
 
+## 📊 الأرقام
+
+| | |
+|---|---|
+| 🎮 ألعاب معرَّبة | **١٧ لعبة** على Steam |
+| 💬 سلاسل نصية | **أكثر من ٨٧,٠٠٠** |
+| ✍️ كلمات عربية | **أكثر من ٦٨٠,٠٠٠** |
+| 📦 إصدارات | حزمة تعريب لكل لعبة، مع دليل تثبيت ودعم |
+
+الأرقام محسوبة من ملفات الترجمة في مشاريعي، وهي الحد الأدنى لا الأعلى.
+
+---
+
 ## 🚀 المشروع الأساسي
 
-### UGLA — منظومة تعريب ألعاب Steam إلى العربية
+### The Missing Level — تعريب ألعاب Steam إلى العربية
 
-`UGLA` ليست مجموعة ترجمات، بل **مصنع تعريبات**: عقد ثابت، وقاعدة معرفة لكل محرّك، وبوابات آلية
-تحجب النشر، ومثبّت يتحقق قبل أن يكتب بايتًا واحدًا.
+مشروع واحد هدفه واضح: أن تصل اللعبة الأجنبية إلى اللاعب العربي كاملةً بالعربية — القوائم،
+والتعليمات، والحوار، والترجمة الفرعية، وأسماء الشخصيات والأماكن والأسلحة.
 
-بدأت من مشكلة واحدة: الترجمة الجيدة تصل إلى اللعبة مقطّعة أو مبتورة أو بمربّعات فارغة،
-لأن أحدًا لم يقس ما يعرضه المحرك. فصار القياس بوابةً لا رأيًا.
+لكل لعبة حزمة تعريب مستقلة تُثبَّت على نسخة اللاعب نفسه، تُزال بلا أثر، وتُحدَّث مع إصدارات
+اللعبة. ومعها دليل عربي قصير للتثبيت، وشرح لما يُعرَّب وما لا يُعرَّب.
 
-ما تنجزه المنظومة اليوم:
+أُعلن كل تعريب جديد على يوتيوب، وأشرح فيه ما تغيّر في اللعبة بعد التعريب.
 
-- جرد شامل لكل حقل نصي في اللعبة، لا قائمة أصناف مختارة
-- تعريب محركات مختلفة: Unity (Mono وIL2CPP)، Unreal (`.pak` وIoStore)، Ren'Py، Electron، Tauri/WebView2
-- خطوط عربية مضمّنة مع فحص تغطية المحارف المستخدمة قبل البناء
-- قياس ملاءمة النص لصندوقه الحقيقي داخل المحرك (TMP وغيره)
-- حماية العناصر المحروسة: `{name}`، `%s`، وسوم HTML/TMP — عددًا ونوعًا
-- بوابات نبرة وأسلوب ومصطلح وجودة وتغطية، لكل بوابة اختبار يثبت أنها ترفض الخطأ
-- مثبّت يحفظ نسخة احتياطية، يقارن SHA-256 قبل وبعد كل ملف، ويستعيد عند أي فشل
-- تصنيف ملفات التعريب بعد كل تحديث من Steam: سليم · مُرقَّع · مُحدَّث · مفقود
-
-`C#` · `C++` · `Python` · `Rust` · `PowerShell` · `Reverse Engineering` · `Arabic Typography`
-
-> لا يُوزَّع أي أصل من أصول الألعاب، ولا نسخة كاملة منها، ولا يُتجاوز أي حماية تقنية.
-> ما يُوزَّع فرق التعريب فقط، ويُطبَّق على نسخة اللعبة التي يملكها اللاعب.
+`C#` · `C++` · `Python` · `Rust`
 
 ---
 
 ## 🛠 أعمل عليه الآن
 
-### تعريب This War of Mine
+### تعريب Call of Juarez: Gunslinger
 
-لعبة ليست نصًّا فقط: واجهة، وأشياء، وأوصاف، وقوائم تُبنى وقت التشغيل.
-أعمل على طبقة الواجهة والأشياء، وأُثبت كل سطح عرض بالجرد قبل أن أعدّه منجزًا.
+لعبة غربية عن الغرب القديم، لغتها مليئة بالعامية والأمثال وأسماء الأسلحة القديمة. التحدي فيها
+أن يبقى الحوار حادًّا وسريعًا كما هو، وأن تصل الترجمة الفرعية في اللحظة نفسها التي يُسمع فيها الصوت.
 
-### UGLA v3 — العقد والأدوات
+`أكثر من ٤,٢٠٠ سلسلة` · `حوار` · `ترجمة فرعية` · `واجهة`
 
-إعادة بناء أدوات الفحص على أساس واحد (`ugla_core`)، وتحويل كل عيب ظهر مرة واحدة إلى اختبار
-يفشل بدونه. الدرس الذي لا اختبار له يبقى مشكلة مفتوحة، لا ذكرى في محادثة.
+### This War of Mine
 
-`Python` · `ugla_core` · `Unity` · `Unreal` · `Windows`
+لعبة عن البقاء، نصّها هادئ وثقيل. أعمل على واجهتها وأشيائها وأوصافها بحذر شديد، لأن كل كلمة
+فيها تصف شيئًا يملكه اللاعب ويحتاجه.
 
 ---
 
 ## 🌍 التعريب
 
-أشتغل على الأجزاء التي تتقاطع فيها اللغة مع الأنظمة منخفضة المستوى، لأن أغلب مشاكل التعريب
-العربي تُولد هناك لا في المعجم.
+### ما أعرّبه
 
-ما أتعامل معه بانتظام:
+- الواجهة والقوائم والإعدادات والرسائل
+- الحوار والترجمة الفرعية والقصة
+- أسماء الشخصيات والأماكن والأسلحة والأدوات
+- الأوصاف والتلميحات والنصوص التي تظهر أثناء اللعب
+- الإشعارات والإنجازات ودلائل اللعب
 
-- هندسة عكسية لملفات الألعاب وحاوياتها، وتحديد ما يقرأه المحرك فعلًا
-- استخراج النصوص من ملفات ثنائية وتسلسلها إلى وحدات قابلة للترجمة
-- الترقيع الثابت: لا حقن وقت تشغيل، ولا إدخال اصطناعي، ولا سرقة تركيز
-- الخطوط: تغطية المحارف، التشكيل، اتجاه النص، والالتفاف داخل صندوق حقيقي
-- سلامة الحفظات: لا كتابة فيها، ولا في الريجستري، ولا خارج نطاق معلن
-- بناء المثبّتات وبصمات التحقق والاستعادة
-- الفصحى من الإنجليزية بالمعنى، بلا إضافة ولا حذف
+### ما أحرص عليه
 
-### المعايير
-
-- كل تعريب يُسلَّم بحزمة ومثبّت، ولا يُنشر قبل تجربة التثبيت والإزالة والاستعادة
-- لا ادعاء اكتمال بلا تغطية مثبتة من مسار العرض
-- ما لا يُقاس لا يُدَّعى: الرقم قبل الحكم
+- **الفصحى من الإنجليزية بالمعنى**، بلا زيادة ولا حذف
+- **نبرة الشخصية**: الجاد يبقى جادًّا، والساخر يبقى ساخرًا
+- **مصطلح موحّد** داخل اللعبة الواحدة من أولها إلى آخرها
+- **عربية طبيعية**: لا ترجمة حرفية، ولا كلمات لا يقولها أحد
+- **مراجعة كاملة** لكل نص قبل الإصدار
+- لا أوزّع أي أصل من أصول الألعاب، ولا نسخة كاملة منها؛ ما يُوزَّع هو التعريب فقط
 
 ---
 
 ## 📂 أعمال مختارة
 
+### [Call of Juarez: Gunslinger](https://store.steampowered.com/app/204450/) — 204450
+
+حكايات الغرب القديم بصوت راوٍ لا يهدأ: حوار سريع، وأسماء أسلحة ومكافآت، وترجمة فرعية تُلاحق الصوت.
+`حوار` · `ترجمة فرعية` · `واجهة`
+
 ### [Roboquest](https://store.steampowered.com/app/692890/) — 692890
 
-تعريب لعبة أكشن سريعة الإيقاع تحتاج نصوصًا قصيرة تُقرأ في لمح البصر، مع ضغط صندوق العرض.
-`Unity` · `حوار وقت القتال` · `ملاءمة صناديق`
+أكشن سريع الإيقاع؛ النص كله يجب أن يُقرأ في لمح البصر، فكل سطر قصير ومباشر.
+`حوار وقت القتال` · `واجهة` · `أسماء`
 
 ### [This War of Mine](https://store.steampowered.com/app/282070/) — 282070
 
-تعريب الواجهة والأشياء: أسماء وأوصاف وقوائم تُبنى وقت التشغيل، لا نصوص ثابتة فقط.
-`Unity` · `واجهة` · `مثبّت مستقل`
+القوائم والأشياء والوصف: لغة هادئة تصف الحاجة والخوف بلا مبالغة.
+`واجهة` · `أوصاف` · `مثبّت مستقل`
 
 ### [BALL x PIT](https://store.steampowered.com/app/2062430/) — 2062430
 
-تعريب لعبة تُعرض فيها الأسماء والأوصاف في مساحات ضيّقة أثناء اللعب.
-`Unity` · `أسماء` · `أوصاف`
+أسماء وأوصاف تظهر في مساحات ضيقة أثناء اللعب؛ كل حرف محسوب.
+`أسماء` · `أوصاف`
 
 ### [Curse of Resthaven](https://store.steampowered.com/app/3796150/) — 3796150
 
-أكبر حمولة عملت عليها، ونقطة تحوّل في طريقة الجرد: التغطية تُثبت من كل حقل، لا من فئات مختارة.
-`Unity IL2CPP` · `جرد شامل`
+أكبر نص عملت عليه: عالم كامل بشخصياته وأماكنه وقصته.
+`قصة` · `حوار` · `واجهة`
 
 ### [Rebirth 2](https://store.steampowered.com/app/3816120/) — 3816120
 
-واجهة عبر TextMeshPro: الالتفاف يُقاس بصندوق TMP الحقيقي، لا بتقدير بصري.
-`Unity TMP` · `خطوط` · `RTL`
+واجهة عربية بخط واضح، ونصوص تُقرأ براحة من أول نظرة.
+`واجهة` · `خط عربي` · `اتجاه النص`
 
 ### [Milki Delivery](https://store.steampowered.com/app/4259360/) — 4259360
 
-جرد تضاعف 4.4 مرات حين صار شاملًا، وكشف 106 نصوص عرض غير مترجمة في حزمة كانت موصوفة بالاكتمال.
-`Unity` · `الجرد الشامل`
+لعبة خفيفة الظل، وترجمتها تحفظ مرحها وأسماء زبائنها.
+`واجهة` · `حوار`
 
 ### [STARCULT: Twisted Age](https://store.steampowered.com/app/4517570/) — 4517570
 
-`Ren'Py`
+رواية بصرية، أي أن النص هو اللعبة: حوار طويل يُقرأ بسلاسة من أول سطر إلى نهايته.
+`رواية بصرية` · `حوار`
 
 ### [Love Is All Around](https://store.steampowered.com/app/2322560/) — 2322560
 
-`YuoGame`
+قصة رومانسية تفاعلية، ونبرتها العربية يجب أن تكون قريبة من القلب لا مترجمة.
+`قصة` · `حوار`
 
 وسواها: Ladies' School Prince · Magical Princess · Five Hearts Under One Roof (S1 وS2) ·
 Love In Summer · The Fame Game II · A Game About Digging A Hole Together
 
-الحزم في صفحة **Releases** في [مستودع التعريبات](https://github.com/yumorgan34-netizen/UGLA-Ta3ribat)،
-وكل حزمة تحوي دليل تثبيت وبيان بصمات SHA-256 لكل ملف.
+الحزم في صفحة **Releases** في [مستودع التعريبات](https://github.com/yumorgan34-netizen/UGLA-Ta3ribat).
 
 ---
 
-## 💻 التقنيات
+## 💻 اللغات والتقنيات
 
 ### اللغات
 
 `C#` · `C++` · `Python` · `Rust` · `PowerShell` · `JavaScript`
 
-### المحركات والحاويات
+### بيئة العمل
 
-`Unity (Mono / IL2CPP)` · `Unreal (pak / IoStore)` · `Ren'Py` · `Electron (asar)` · `Tauri / WebView2`
-
-### الأنظمة والتعريب
-
-`Reverse Engineering` · `Binary Patching` · `Arabic Typography` · `TMP / RTL` · `SHA-256 Verification` · `Windows` · `Steam`
-
-### الأدوات
-
-`Git` · `GitHub` · `.NET` · `Python Tooling` · `Pillow` · `Steamworks` · `Windows CMD / PowerShell`
+`Windows` · `Steam` · `Unity` · `Unreal` · `Ren'Py` · `Git` · `.NET`
 
 ---
 
@@ -156,9 +151,8 @@ Love In Summer · The Fame Game II · A Game About Digging A Hole Together
 - 📍 Windows / Steam — التعريب العربي للألعاب
 - 🎓 خريج جامعي — علوم الحاسب
 - 🌍 مترجم ألعاب: فصحى من الإنجليزية، بالمعنى، بلا زيادة ولا نقصان
-- 🔧 مهتم بالمحركات، والخطوط العربية، وهندسة عكسية لملفات الألعاب
 - 🎬 أُنشر على يوتيوب: [@TheMissingLevel](https://www.youtube.com/@TheMissingLevel)
-- 💬 النقاش والملاحظات: Issues في المستودعات
+- 💬 الملاحظات والطلبات: Issues في المستودعات
 - 🤲 الحمد لله
 
 </div>
@@ -167,20 +161,20 @@ Love In Summer · The Fame Game II · A Game About Digging A Hole Together
 
 ## English
 
-I'm **Riyad**, a game localization specialist and localization-tooling engineer.
-I localize Steam games into Arabic — UI, dialogue, names and fonts — and rebuild what the
-engine actually displays, not just what the translation file contains.
+I'm **Riyad**, an Arabic game localization specialist. I localize Steam games into Arabic —
+story, dialogue, subtitles, UI, and names — so Arabic players can play the game in their own
+language and feel it the way its makers intended.
 
-I studied computer science and graduated with a BSc. My work sits where **translation** meets
-**reverse engineering**, **Arabic typography** and **build tooling**. I build UGLA, a
-localization pipeline with automated gates (tone, style, glossary, quality, coverage, glyph
-coverage, text fit, package integrity), engine knowledge for Unity, Unreal, Ren'Py, Electron
-and Tauri/WebView2, and verifier-based installers that back up, check SHA-256 and restore on
-failure.
+I studied computer science and graduated with a BSc. I translate for meaning, not word by word:
+clear Modern Standard Arabic, a voice that keeps each character's tone, and one consistent
+glossary from the first screen to the last.
+
+**17 games** localized · **87,000+** strings · **680,000+** Arabic words · an install package
+with a short Arabic guide for every game.
 
 **Brand:** The Missing Level — *play it in Arabic* · **YouTube:** [@TheMissingLevel](https://www.youtube.com/@TheMissingLevel)
 
-`C#` · `C++` · `Python` · `Rust` · `Reverse Engineering` · `Arabic Typography`
+`C#` · `C++` · `Python` · `Rust`
 
-No original game assets are distributed. Packs carry only the localization diff and apply to
-a copy of the game the player owns. Game names and assets belong to their respective owners.
+No original game assets are distributed. Each pack carries the Arabic localization only and
+applies to a copy of the game the player owns. Game names and assets belong to their owners.
