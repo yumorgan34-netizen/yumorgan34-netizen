@@ -85,7 +85,7 @@
 ### [Call of Juarez: Gunslinger](https://store.steampowered.com/app/204450/) — 204450
 
 حكايات الغرب القديم بصوت راوٍ لا يهدأ: حوار سريع، وأسماء أسلحة ومكافآت، وترجمة فرعية تُلاحق الصوت.
-`حوار` · `ترجمة فرعية` · `واجهة`
+`حوار` · `ترجمة فرعية` · `واجهة` · [التحميل](https://github.com/yumorgan34-netizen/Call-of-Juarez-Gunslinger-Arabic/releases/latest)
 
 ### [Roboquest](https://store.steampowered.com/app/692890/) — 692890
 
