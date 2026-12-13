@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| 🎮 ألعاب معرَّبة | **١٧ لعبة** على Steam |
+| 🎮 ألعاب معرَّبة | **٢٠ لعبة** على Steam |
 | 💬 سلاسل نصية | **أكثر من ٨٧,٠٠٠** |
 | ✍️ كلمات عربية | **أكثر من ٦٨٠,٠٠٠** |
 | 📦 إصدارات | حزمة تعريب لكل لعبة، مع دليل تثبيت ودعم |
@@ -127,8 +127,10 @@
 قصة رومانسية تفاعلية، ونبرتها العربية يجب أن تكون قريبة من القلب لا مترجمة.
 `قصة` · `حوار`
 
-وسواها: Ladies' School Prince · Magical Princess · Five Hearts Under One Roof (S1 وS2) ·
-Love In Summer · The Fame Game II · A Game About Digging A Hole Together
+وسواها: Ladies' School Prince · [Magical Princess](https://github.com/yumorgan34-netizen/Magical-Princess-Arabic) ·
+Five Hearts Under One Roof (S1 وS2) · Love In Summer · The Fame Game II · [Ember Express](https://github.com/yumorgan34-netizen/Ember-Express-Arabic) ·
+[Graveyard Keeper 2](https://github.com/yumorgan34-netizen/Graveyard-Keeper-2-Arabic) · [Well Dweller](https://github.com/yumorgan34-netizen/Well-Dweller-Arabic) ·
+A Game About Digging A Hole Together
 
 الحزم في صفحة **Releases** في [مستودع التعريبات](https://github.com/yumorgan34-netizen/UGLA-Ta3ribat).
 
@@ -169,7 +171,7 @@ I studied computer science and graduated with a BSc. I translate for meaning, no
 clear Modern Standard Arabic, a voice that keeps each character's tone, and one consistent
 glossary from the first screen to the last.
 
-**17 games** localized · **87,000+** strings · **680,000+** Arabic words · an install package
+**20 games** localized · **87,000+** strings · **680,000+** Arabic words · an install package
 with a short Arabic guide for every game.
 
 **Brand:** The Missing Level — *play it in Arabic* · **YouTube:** [@TheMissingLevel](https://www.youtube.com/@TheMissingLevel)
