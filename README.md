@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| 🎮 ألعاب معرَّبة | **٢٢ لعبة** على Steam |
+| 🎮 ألعاب معرَّبة | **٢٤ لعبة** على Steam |
 | 💬 سلاسل نصية | **أكثر من ٨٧,٠٠٠** |
 | ✍️ كلمات عربية | **أكثر من ٦٨٠,٠٠٠** |
 | 📦 إصدارات | حزمة تعريب لكل لعبة، مع دليل تثبيت ودعم |
@@ -117,6 +117,12 @@
 بقاء وبناء بطاقات في دوائر الجحيم: بطاقات وتمائم وحوار، بأسماء قصيرة تُقرأ أثناء القتال.
 `بطاقات` · `حوار` · [التحميل](https://github.com/yumorgan34-netizen/Hell-Maiden-Arabic/releases/latest)
 
+### [Medieval Dynasty](https://store.steampowered.com/app/1129580/) — 1129580
+
+لعبة بناء وحياة في العصور الوسطى: قوائم وإعدادات وحوارات وسرد مهام وأسماء أغراض ووصفات،
+وشعار اللعبة في القائمة الرئيسية بالعربية.
+`واجهة` · `حوار` · `أغراض` · [التحميل](https://github.com/yumorgan34-netizen/Medieval-Dynasty-Arabic/releases/latest)
+
 ### [Curse of Resthaven](https://store.steampowered.com/app/3796150/) — 3796150
 
 أكبر نص عملت عليه: عالم كامل بشخصياته وأماكنه وقصته.
@@ -186,7 +192,7 @@ I studied computer science and graduated with a BSc. I translate for meaning, no
 clear Modern Standard Arabic, a voice that keeps each character's tone, and one consistent
 glossary from the first screen to the last.
 
-**23 games** localized · **87,000+** strings · **680,000+** Arabic words · an install package
+**24 games** localized · **87,000+** strings · **680,000+** Arabic words · an install package
 with a short Arabic guide for every game.
 
 **Brand:** The Missing Level — *play it in Arabic* · **YouTube:** [@TheMissingLevel](https://www.youtube.com/@TheMissingLevel)
