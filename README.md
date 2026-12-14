@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| 🎮 ألعاب معرَّبة | **٢٠ لعبة** على Steam |
+| 🎮 ألعاب معرَّبة | **٢١ لعبة** على Steam |
 | 💬 سلاسل نصية | **أكثر من ٨٧,٠٠٠** |
 | ✍️ كلمات عربية | **أكثر من ٦٨٠,٠٠٠** |
 | 📦 إصدارات | حزمة تعريب لكل لعبة، مع دليل تثبيت ودعم |
@@ -102,6 +102,11 @@
 أسماء وأوصاف تظهر في مساحات ضيقة أثناء اللعب؛ كل حرف محسوب.
 `أسماء` · `أوصاف` · [التحميل](https://github.com/yumorgan34-netizen/BALL-x-PIT-Arabic/releases/latest)
 
+### [Brotato](https://store.steampowered.com/app/1942280/) — 1942280
+
+لعبة موجات سريعة؛ النص يظهر ثانية واحدة، فكل اسم سلاح أو ترقية قصير وواضح.
+`متجر` · `ترقيات` · [التحميل](https://github.com/yumorgan34-netizen/Brotato-Arabic/releases/latest)
+
 ### [Curse of Resthaven](https://store.steampowered.com/app/3796150/) — 3796150
 
 أكبر نص عملت عليه: عالم كامل بشخصياته وأماكنه وقصته.
@@ -171,7 +176,7 @@ I studied computer science and graduated with a BSc. I translate for meaning, no
 clear Modern Standard Arabic, a voice that keeps each character's tone, and one consistent
 glossary from the first screen to the last.
 
-**20 games** localized · **87,000+** strings · **680,000+** Arabic words · an install package
+**21 games** localized · **87,000+** strings · **680,000+** Arabic words · an install package
 with a short Arabic guide for every game.
 
 **Brand:** The Missing Level — *play it in Arabic* · **YouTube:** [@TheMissingLevel](https://www.youtube.com/@TheMissingLevel)
