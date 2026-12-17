@@ -18,8 +18,8 @@
 
 | | |
 |---|---|
-| 🎮 ألعاب معرَّبة | **٢٧ لعبة** على Steam |
-| 💬 سلاسل نصية | **أكثر من ١٠١,٠٠٠** |
+| 🎮 ألعاب معرَّبة | **٢٨ لعبة** على Steam |
+| 💬 سلاسل نصية | **أكثر من ١٠٣,٦٧٦** |
 | ✍️ كلمات عربية | **أكثر من ٦٨٠,٠٠٠** |
 | 📦 إصدارات | حزمة تعريب لكل لعبة، مع دليل تثبيت ودعم |
 
@@ -154,6 +154,7 @@ Five Hearts Under One Roof (S1 وS2) · Love In Summer · The Fame Game II · [E
 [Graveyard Keeper](https://github.com/yumorgan34-netizen/Graveyard-Keeper-Arabic) ·
 [CRACK](https://github.com/yumorgan34-netizen/CRACK-Arabic) ·
 [Pink Noise](https://github.com/yumorgan34-netizen/Pink-Noise-Arabic) ·
+[The House of Tesla](https://github.com/yumorgan34-netizen/The-House-of-Tesla-Arabic) ·
 A Game About Digging A Hole Together
 
 الحزم في صفحة **Releases** في [مستودع التعريبات](https://github.com/yumorgan34-netizen/UGLA-Ta3ribat).
@@ -195,7 +196,7 @@ I studied computer science and graduated with a BSc. I translate for meaning, no
 clear Modern Standard Arabic, a voice that keeps each character's tone, and one consistent
 glossary from the first screen to the last.
 
-**27 games** localized · **101,000+** strings · **680,000+** Arabic words · an install package
+**28 games** localized · **103,676+** strings · **680,000+** Arabic words · an install package
 with a short Arabic guide for every game.
 
 **Brand:** The Missing Level — *play it in Arabic* · **YouTube:** [@TheMissingLevel](https://www.youtube.com/@TheMissingLevel)
