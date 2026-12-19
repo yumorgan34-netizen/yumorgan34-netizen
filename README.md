@@ -18,8 +18,8 @@
 
 | | |
 |---|---|
-| 🎮 ألعاب معرَّبة | **٢٩ لعبة** على Steam |
-| 💬 سلاسل نصية | **أكثر من ١٠٤,٩٢١** |
+| 🎮 ألعاب معرَّبة | **٣٣ لعبة** على Steam |
+| 💬 سلاسل نصية | **أكثر من ١٧٥,٣٥٣** |
 | ✍️ كلمات عربية | **أكثر من ٦٨٠,٠٠٠** |
 | 📦 إصدارات | حزمة تعريب لكل لعبة، مع دليل تثبيت ودعم |
 
@@ -156,6 +156,10 @@ Five Hearts Under One Roof (S1 وS2) · Love In Summer · The Fame Game II · [E
 [Pink Noise](https://github.com/yumorgan34-netizen/Pink-Noise-Arabic) ·
 [The House of Tesla](https://github.com/yumorgan34-netizen/The-House-of-Tesla-Arabic) ·
 [BOXROOM](https://github.com/yumorgan34-netizen/BOXROOM-Arabic) ·
+[Hotline Miami](https://github.com/yumorgan34-netizen/Hotline-Miami-Arabic) ·
+[NEEDY GIRL OVERDOSE](https://github.com/yumorgan34-netizen/Needy-Girl-Overdose-Arabic) ·
+[My Time at Sandrock](https://github.com/yumorgan34-netizen/My-Time-at-Sandrock-Arabic) ·
+[PengPong](https://github.com/yumorgan34-netizen/PengPong-Arabic) ·
 A Game About Digging A Hole Together
 
 الحزم في صفحة **Releases** في [مستودع التعريبات](https://github.com/yumorgan34-netizen/UGLA-Ta3ribat).
@@ -197,7 +201,7 @@ I studied computer science and graduated with a BSc. I translate for meaning, no
 clear Modern Standard Arabic, a voice that keeps each character's tone, and one consistent
 glossary from the first screen to the last.
 
-**29 games** localized · **104,921+** strings · **680,000+** Arabic words · an install package
+**33 games** localized · **175,353+** strings · **680,000+** Arabic words · an install package
 with a short Arabic guide for every game.
 
 **Brand:** The Missing Level — *play it in Arabic* · **YouTube:** [@TheMissingLevel](https://www.youtube.com/@TheMissingLevel)
