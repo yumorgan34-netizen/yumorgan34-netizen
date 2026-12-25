@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| 🎮 ألعاب معرَّبة | **٤٥ لعبة** على Steam |
+| 🎮 ألعاب معرَّبة | **٤٦ لعبة** على Steam |
 | 💬 سلاسل نصية | **أكثر من ١٧٥,٣٥٣** |
 | ✍️ كلمات عربية | **أكثر من ٦٨٠,٠٠٠** |
 | 📦 إصدارات | حزمة تعريب لكل لعبة، مع دليل تثبيت ودعم |
@@ -172,6 +172,7 @@ Five Hearts Under One Roof (S1 وS2) · Love In Summer · The Fame Game II · [E
 [Don't FOOL ME, Beauties!](https://github.com/yumorgan34-netizen/Dont-Fool-Me-Beauties-Arabic) ·
 [Sea of Stars](https://github.com/yumorgan34-netizen/Sea-of-Stars-Arabic) ·
 [Low-Budget Repairs](https://github.com/yumorgan34-netizen/Low-Budget-Repairs-Arabic) ·
+[Men of War: Assault Squad 2](https://github.com/yumorgan34-netizen/Men-of-War-Assault-Squad-2-Arabic) ·
 A Game About Digging A Hole Together
 
 الحزم في صفحة **Releases** في [مستودع التعريبات](https://github.com/yumorgan34-netizen/UGLA-Ta3ribat).
@@ -213,7 +214,7 @@ I studied computer science and graduated with a BSc. I translate for meaning, no
 clear Modern Standard Arabic, a voice that keeps each character's tone, and one consistent
 glossary from the first screen to the last.
 
-**45 games** localized · **175,353+** strings · **680,000+** Arabic words · an install package
+**46 games** localized · **175,353+** strings · **680,000+** Arabic words · an install package
 with a short Arabic guide for every game.
 
 **Brand:** The Missing Level — *play it in Arabic* · **YouTube:** [@TheMissingLevel](https://www.youtube.com/@TheMissingLevel)
