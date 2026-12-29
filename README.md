@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| 🎮 ألعاب معرَّبة | **٥٣ لعبة** على Steam |
+| 🎮 ألعاب معرَّبة | **٥٤ لعبة** على Steam وEpic Games |
 | 💬 سلاسل نصية | **أكثر من ١٧٥,٣٥٣** |
 | ✍️ كلمات عربية | **أكثر من ٦٨٠,٠٠٠** |
 | 📦 إصدارات | حزمة تعريب لكل لعبة، مع دليل تثبيت ودعم |
@@ -176,6 +176,7 @@ Five Hearts Under One Roof (S1 وS2) · Love In Summer · The Fame Game II · [E
 [Fallout: New Vegas](https://github.com/yumorgan34-netizen/Fallout-New-Vegas-Arabic) ·
 [Queen's Domain](https://github.com/yumorgan34-netizen/Queens-Domain-Arabic) ·
 [The Mildew Children](https://github.com/yumorgan34-netizen/The-Mildew-Children-Arabic) ·
+[Alien: Isolation](https://github.com/yumorgan34-netizen/Alien-Isolation-Arabic) ·
 A Game About Digging A Hole Together
 
 الحزم في صفحة **Releases** في [مستودع التعريبات](https://github.com/yumorgan34-netizen/UGLA-Ta3ribat).
@@ -217,7 +218,7 @@ I studied computer science and graduated with a BSc. I translate for meaning, no
 clear Modern Standard Arabic, a voice that keeps each character's tone, and one consistent
 glossary from the first screen to the last.
 
-**53 games** localized · **175,353+** strings · **680,000+** Arabic words · an install package
+**54 games** localized · **175,353+** strings · **680,000+** Arabic words · an install package
 with a short Arabic guide for every game.
 
 **Brand:** The Missing Level — *play it in Arabic* · **YouTube:** [@TheMissingLevel](https://www.youtube.com/@TheMissingLevel)
