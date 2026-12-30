@@ -18,9 +18,9 @@
 
 | | |
 |---|---|
-| 🎮 ألعاب معرَّبة | **٥٤ لعبة** على Steam وEpic Games |
-| 💬 سلاسل نصية | **أكثر من ١٧٥,٣٥٣** |
-| ✍️ كلمات عربية | **أكثر من ٦٨٠,٠٠٠** |
+| 🎮 ألعاب معرَّبة | **٥٦ لعبة** على Steam وEpic Games |
+| 💬 سلاسل نصية | **أكثر من ١٩٤,٠٩٣** |
+| ✍️ كلمات عربية | **أكثر من ٨٥١,٧٠٦** |
 | 📦 إصدارات | حزمة تعريب لكل لعبة، مع دليل تثبيت ودعم |
 
 الأرقام محسوبة من ملفات الترجمة في مشاريعي، وهي الحد الأدنى لا الأعلى.
@@ -177,6 +177,8 @@ Five Hearts Under One Roof (S1 وS2) · Love In Summer · The Fame Game II · [E
 [Queen's Domain](https://github.com/yumorgan34-netizen/Queens-Domain-Arabic) ·
 [The Mildew Children](https://github.com/yumorgan34-netizen/The-Mildew-Children-Arabic) ·
 [Alien: Isolation](https://github.com/yumorgan34-netizen/Alien-Isolation-Arabic) ·
+[Cozy Game Restoration](https://github.com/yumorgan34-netizen/Cozy-Game-Restoration-Arabic) ·
+[Doloc Town](https://github.com/yumorgan34-netizen/Doloc-Town-Arabic) ·
 A Game About Digging A Hole Together
 
 الحزم في صفحة **Releases** في [مستودع التعريبات](https://github.com/yumorgan34-netizen/UGLA-Ta3ribat).
@@ -218,7 +220,7 @@ I studied computer science and graduated with a BSc. I translate for meaning, no
 clear Modern Standard Arabic, a voice that keeps each character's tone, and one consistent
 glossary from the first screen to the last.
 
-**54 games** localized · **175,353+** strings · **680,000+** Arabic words · an install package
+**56 games** localized · **194,093+** strings · **851,706+** Arabic words · an install package
 with a short Arabic guide for every game.
 
 **Brand:** The Missing Level — *play it in Arabic* · **YouTube:** [@TheMissingLevel](https://www.youtube.com/@TheMissingLevel)
