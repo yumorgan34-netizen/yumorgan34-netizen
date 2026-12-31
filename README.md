@@ -38,7 +38,7 @@
 
 |---|---|
 
-| 🎮 ألعاب معرَّبة | **٥٨ لعبة** على Steam وEpic Games |
+| 🎮 ألعاب معرَّبة | **٥٩ لعبة** على Steam وEpic Games |
 
 | 💬 سلاسل نصية | **أكثر من ٢٠٤,١١١** |
 
@@ -359,6 +359,7 @@ Five Hearts Under One Roof (S1 وS2) · Love In Summer · The Fame Game II · [E
 [Doloc Town](https://github.com/yumorgan34-netizen/Doloc-Town-Arabic) ·
 [DREADMOOR](https://github.com/yumorgan34-netizen/Dreadmoor-Arabic) ·
 [Little Problems](https://github.com/yumorgan34-netizen/Little-Problems-Arabic) ·
+[Scritchy Scratchy](https://github.com/yumorgan34-netizen/Scritchy-Scratchy-Arabic) ·
 A Game About Digging A Hole Together
 
 
@@ -441,7 +442,7 @@ glossary from the first screen to the last.
 
 
 
-**58 games** localized · **204,111+** strings · **932,240+** Arabic words · an install package
+**59 games** localized · **204,111+** strings · **932,240+** Arabic words · an install package
 
 with a short Arabic guide for every game.
 
