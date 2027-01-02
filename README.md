@@ -78,15 +78,15 @@
 
 
 
-| 🎮 ألعاب معرَّبة | **٦٢ لعبة** على Steam وEpic Games |
+| 🎮 ألعاب معرَّبة | **٦٧ لعبة** على Steam وEpic Games |
 
 
 
-| 💬 سلاسل نصية | **أكثر من ٢١٧,٤٦٩** |
+| 💬 سلاسل نصية | **أكثر من ٢٣٣,٦٦٢** |
 
 
 
-| ✍️ كلمات عربية | **أكثر من ١,٠٣٨,٢٥٩** |
+| ✍️ كلمات عربية | **أكثر من ١,١٥٦,٤٥٣** |
 
 
 
@@ -728,6 +728,16 @@ Five Hearts Under One Roof (S1 وS2) · Love In Summer · The Fame Game II · [E
 
 [The Scouring](https://github.com/yumorgan34-netizen/The-Scouring-Arabic) ·
 
+[Warhammer Survivors](https://github.com/yumorgan34-netizen/Warhammer-Survivors-Arabic) ·
+
+[Vanguard Exiles](https://github.com/yumorgan34-netizen/Vanguard-Exiles-Arabic) ·
+
+[Probably Stolen](https://github.com/yumorgan34-netizen/Probably-Stolen-Arabic) ·
+
+[The Messenger](https://github.com/yumorgan34-netizen/The-Messenger-Arabic) ·
+
+[Behind the Frame: The Finest Scenery](https://github.com/yumorgan34-netizen/Behind-the-Frame-Arabic) ·
+
 A Game About Digging A Hole Together
 
 
@@ -892,7 +902,7 @@ glossary from the first screen to the last.
 
 
 
-**62 games** localized · **217,469+** strings · **1,038,259+** Arabic words · an install package
+**67 games** localized · **233,662+** strings · **1,156,453+** Arabic words · an install package
 
 
 
